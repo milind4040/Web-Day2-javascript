@@ -1,0 +1,19 @@
+<script>
+    let brands = ['nike', 'puma', 'adidas'];
+
+    //any funtion which is passed as an argument to an outer funtiion is called as callback func
+    brands.forEach(function (val, i) {
+        console.log(val, i);
+    });
+
+    //console.log(brands.length);
+    //let arr[]
+    brands.forEach((val, i) => {
+        console.log(val, i);
+    });
+
+    users = ['user1', 'user2', 'user3'];
+    //[dr.user1,dr.user2]
+    let ans = users.map(value => 'Dr.' + value);
+    console.log(ans);
+</script>
